@@ -1,0 +1,48 @@
+# ---------------------------------------------------------------
+# Participant data must never be committed (REK 2013/754; GDPR).
+# Only code, configuration templates and documentation belong here.
+# ---------------------------------------------------------------
+
+# Imaging data and derivatives
+*.nii
+*.nii.gz
+*.mif
+*.mif.gz
+*.mih
+*.h5
+*.hdf5
+*.bval
+*.bvec
+*.json
+!config/*.json
+
+# Tabular data, model objects and outputs
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.rds
+*.RData
+*.rda
+*.pkl
+*.npy
+*.npz
+data/
+derivatives/
+outputs/
+results/
+figures/
+logs/
+*.log
+
+# Local configuration (copy config/paths.example.sh to config/paths.sh)
+config/paths.sh
+
+# Python / R / OS clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.Rhistory
+.Rproj.user/
+renv/library/
+.DS_Store

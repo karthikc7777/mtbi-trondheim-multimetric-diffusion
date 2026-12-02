@@ -1,0 +1,7 @@
+# R 4.5.3 (versions as used for the published analyses)
+brms 2.23.0
+rstan 2.32.7
+emmeans 2.0.3
+posterior 1.7.0
+tidyverse 2.0.0
+ModelArray 0.1.5
