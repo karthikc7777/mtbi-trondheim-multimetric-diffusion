@@ -16,9 +16,9 @@ The scripts are provided so that the analyses can be inspected and applied to ot
 
 | Folder | Contents | Manuscript section |
 |---|---|---|
-| `scripts/01_preprocessing` | Diffusion preprocessing, fixel-based analysis (FD) and free-water fitting (FW-FA, FW-MD) | Methods 2.3; Supplementary S1 |
+| `scripts/01_preprocessing` | Registration of participants to the time-point-specific templates (preprocessing, fixel derivation and free-water fitting are described in the Methods) | Methods 2.3; Supplementary S1 |
 | `scripts/02_regional_extraction` | JHU ICBM-DTI-81 atlas propagation and whole-ROI extraction (43 ROIs; voxel masks for tensor metrics, fixel masks for FD) | Methods 2.3 |
-| `scripts/03_cross_sectional` | Whole-brain fixel-wise inference (CFE), ROI group comparisons with bootstrap CIs, element-wise effect sizes (ModelArray) | Methods 2.5.1; Results 3.1 |
+| `scripts/03_cross_sectional` | Element-wise GLMs and effect sizes (ModelArray), ROI group comparisons with bootstrap CIs, dissociation and focality maps | Methods 2.5.1; Results 3.1 |
 | `scripts/04_longitudinal` | Bayesian group × time mixed-effects models (brms), ROI selection, log-scale and motion sensitivity refits | Methods 2.5.2; Results 3.2; Supplementary S2, S7 |
 | `scripts/05_normative_outcome` | Normative models, direction-aligned composites, Mahalanobis distance, GOSE associations | Methods 2.5.3; Results 3.3–3.4; Supplementary S3–S5 |
 | `scripts/06_classification` | Nested cross-validated classification and corrected resampled *t*-tests | Methods 2.5.4; Supplementary S6 |
@@ -40,6 +40,7 @@ The scripts are provided so that the analyses can be inspected and applied to ot
 | `build_crosssectional_roi_means.py` | Whole-ROI means of FA, FW-FA and FD per participant and time point (43 JHU ROIs) | Methods 2.3 |
 | `build_crosssectional_roi_means_MD_FWMD_MRupdate.py` | As above for MD and FW-MD | Methods 2.3 |
 | **03_cross_sectional** | | |
+| *(not included)* | Whole-brain fixel-wise FD inference with connectivity-based fixel enhancement (`fixelcfestats`, MRtrix3) on the SIFT-filtered tractogram, as described in Supplementary S1 | Methods 2.5.1; Supplementary S1 |
 | `modelarray_voxels_v2.sh`, `modelarray_voxels_fwe_v2.sh` | Element-wise GLMs for FA/MD and FW-FA/FW-MD (ModelArray) | Methods 2.5.1; Table S4 |
 | `modelarray_voxels_fwe_00admission_MRupdate_no1158_v2.sh` | 72-hour FW-FA/FW-MD re-run with one participant excluded | Methods 2.5.1 |
 | `modelarray_smooth_v3.sh` | Fixel-wise FD GLMs with smoothing (ModelArray) | Methods 2.5.1; Table S4 |
