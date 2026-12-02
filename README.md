@@ -16,7 +16,7 @@ The scripts are provided so that the analyses can be inspected and applied to ot
 
 | Folder | Contents | Manuscript section |
 |---|---|---|
-| `scripts/01_preprocessing` | Registration of participants to the time-point-specific templates (preprocessing, fixel derivation and free-water fitting are described in the Methods) | Methods 2.3; Supplementary S1 |
+| `scripts/01_preprocessing` | FOD-guided registration of participants to the time-point-specific templates (preprocessing, fixel derivation and free-water fitting are described in the Methods) | Methods 2.3; Supplementary S1 |
 | `scripts/02_regional_extraction` | JHU ICBM-DTI-81 atlas propagation and whole-ROI extraction (43 ROIs; voxel masks for tensor metrics, fixel masks for FD) | Methods 2.3 |
 | `scripts/03_cross_sectional` | Element-wise GLMs and effect sizes (ModelArray), ROI group comparisons with bootstrap CIs, dissociation and focality maps | Methods 2.5.1; Results 3.1 |
 | `scripts/04_longitudinal` | Bayesian group × time mixed-effects models (brms), ROI selection, log-scale and motion sensitivity refits | Methods 2.5.2; Results 3.2; Supplementary S2, S7 |
@@ -30,7 +30,7 @@ The scripts are provided so that the analyses can be inspected and applied to ot
 | Script | Purpose | Reported in |
 |---|---|---|
 | **01_preprocessing** | | |
-| `coregistering_subjects_template_cross_sectional_ANTs.sh` | Registration of each participant to the time-point-specific template (ANTs), used to bring scalar maps into template space | Methods 2.3 |
+| `coregistering_subjects_template_cross_sectional_MRtrix.sh` | FOD-guided nonlinear registration of each participant to the time-point-specific FOD template (`mrregister`), transformation to template space (`mrtransform`) and registration QC (mean absolute error) | Methods 2.3; Supplementary S1 |
 | *(not included)* | Diffusion preprocessing, response functions, FOD templates and fixel derivation followed the MRtrix3 multi-tissue fixel-based analysis tutorial; free-water maps were fitted with DIPY (see Methods 2.3 and Supplementary S1) | Methods 2.3; Supplementary S1 |
 | **02_regional_extraction** | | |
 | `make_JHU_fixel_masks_via_FAtemplate.sh` | Registration of each time point's FA reference to the JHU ICBM-FA template (ANTs SyN), propagation of the JHU labels to template space and conversion to fixel masks | Methods 2.3 |
