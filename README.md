@@ -2,7 +2,7 @@
 
 Analysis code for:
 
-> Chary K, *et al.* Distributed normative deviations in white matter diffusion and functional outcome after mild traumatic brain injury: a longitudinal multimetric cohort study. *Submitted to NeuroImage: Clinical* (2026).
+> Chary K, *et al.* Distributed normative deviations in white matter diffusion and functional outcome after mild traumatic brain injury: a longitudinal multimetric cohort study. *Manuscript in preparation (2026).
 
 The study compares fractional anisotropy (FA), free-water-corrected FA (FW-FA) and fixel-based fibre density (FD) in participants with mild traumatic brain injury (mTBI) and matched controls at 72 hours, 3 months and 12 months after injury. It relates individual normative deviations to the Glasgow Outcome Scale-Extended (GOSE). Mean diffusivity (MD) and free-water-corrected MD (FW-MD) were exploratory comparators.
 
